@@ -35,6 +35,13 @@ reduced.addEventListener('change', () => {
 if (!reduced.matches && !navigator.connection?.saveData) startDemo();
 play.hidden = false;
 
+if (/Firefox\//.test(navigator.userAgent)) {
+  const [chrome, firefox] = document.querySelectorAll('.stores .action');
+  chrome.before(firefox);
+  firefox.classList.add('primary');
+  chrome.classList.remove('primary');
+}
+
 const mobile = document.querySelector('#mobile');
 const phone = matchMedia('(max-width: 760px) and (pointer: coarse)');
 function setDevice() {

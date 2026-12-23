@@ -8,7 +8,7 @@ Follow lyrics right on SoundCloud. Keep a small panel beside your music while yo
 
 ## Try it on a track
 
-Install the free extension, open [SoundCloud](https://soundcloud.com/) on desktop and play a track. Click the CloudLyrics button to open the lyrics panel, or press **F** to go fullscreen.
+Install the free extension, open [SoundCloud](https://soundcloud.com/) on desktop and play a track. Firefox needs version 140 or later. Click the CloudLyrics button to open the lyrics panel, or press **F** to go fullscreen.
 
 - **Replay a verse.** Click a timed line to jump to that part of the song.
 - **Read a translation.** Choose **Translate lyrics** to read line-by-line translations as you listen.
@@ -16,7 +16,7 @@ Install the free extension, open [SoundCloud](https://soundcloud.com/) on deskto
 
 ## How closely will the words follow the vocals?
 
-It depends on the recording. Some tracks have timestamps for individual words, syllables and even backing vocals. Others have just one timestamp per line. In that case, CloudLyrics estimates how quickly to highlight the words. The demo uses estimated word timing for *Youth* and *Snooze*.
+It depends on the recording. Some tracks have timestamps for individual words, syllables and even backing vocals. Others have just one timestamp per line, so the whole line is highlighted at once. The demo was recorded with an earlier version that estimated word timing for *Youth* and *Snooze*.
 
 If only plain text is available, you’ll see **Unsynced lyrics**. Some tracks have no match.
 

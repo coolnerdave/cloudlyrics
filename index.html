@@ -3,20 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-src 'none'">
-  <title>CloudLyrics — Synced lyrics for SoundCloud</title>
-  <meta name="description" content="Follow lyrics as you listen on SoundCloud. Free for Chrome and Firefox on desktop. Synced lyrics are available on supported tracks.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>CloudLyrics: SoundCloud lyrics for Chrome and Firefox</title>
+  <meta name="description" content="CloudLyrics is a free browser extension that shows lyrics on SoundCloud, synced to the music when timing is available. For Chrome and Firefox on desktop.">
   <meta name="theme-color" content="#100e0f">
   <link rel="canonical" href="https://www.cloudlyrics.org/">
-  <meta property="og:title" content="CloudLyrics — Lyrics for SoundCloud">
+  <meta property="og:title" content="CloudLyrics: SoundCloud lyrics for Chrome and Firefox">
   <meta property="og:description" content="Follow the words in fullscreen or keep a small lyrics panel beside your music. Free for Chrome and Firefox.">
   <meta property="og:url" content="https://www.cloudlyrics.org/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.cloudlyrics.org/homepage/montage.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="homepage/breath-32.png">
+  <link rel="icon" href="homepage/breath-96.png" sizes="96x96">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CloudLyrics","url":"https://www.cloudlyrics.org/"}</script>
   <link rel="stylesheet" href="homepage/site.css?v=11">
-  <script defer src="homepage/site.js?v=9"></script>
+  <script defer src="homepage/site.js?v=10"></script>
 </head>
 <body>
   <header>
@@ -28,7 +30,7 @@
   </header>
   <main>
     <h1><em>Get lyrics for</em> SoundCloud</h1>
-    <p class="lead">Follow along in sync when available, or read at your own pace.</p>
+    <p class="lead">A browser extension that shows lyrics as you listen, in sync when timing is available.</p>
     <div id="mobile" hidden>
       <button class="action primary" id="save">Save for desktop <span aria-hidden="true">↗</span></button>
       <p id="status" role="status"></p>
@@ -49,7 +51,7 @@
     <figure aria-label="CloudLyrics fullscreen preview">
       <div class="screen">
         <button id="play-demo" aria-controls="film" aria-label="Play demo" hidden></button>
-        <video id="film" hidden muted playsinline loop preload="none" width="1440" height="810" poster="homepage/montage.jpg" aria-label="Silent demo of lyrics highlighting word by word across three tracks with artwork colours changing to match" src="homepage/montage.mp4"></video>
+        <video id="film" tabindex="-1" hidden muted playsinline loop preload="none" width="1440" height="810" poster="homepage/montage.jpg" aria-label="Silent demo of lyrics highlighting word by word across three tracks with artwork colours changing to match" src="homepage/montage.mp4"></video>
         <img src="homepage/montage.jpg" width="1440" height="810" fetchpriority="high" alt="Highlighted lyrics beside album artwork on a dark teal background.">
       </div>
     </figure>
