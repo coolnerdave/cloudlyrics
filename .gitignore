@@ -1,0 +1,16 @@
+# This repo holds the website, README and licence. Ignore everything else.
+/*
+!/.gitignore
+!/CNAME
+!/LICENSE
+!/PRIVACY.md
+!/README.md
+!/index.html
+!/robots.txt
+!/sitemap.xml
+!/contact/
+!/effects/
+!/homepage/
+!/privacy/
+!/welcome/
+.DS_Store

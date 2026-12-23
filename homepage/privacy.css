@@ -1,0 +1,10 @@
+.policy {text-align:left;width:min(90%,680px);margin:auto}
+.policy h1 {font-size:clamp(44px,6vw,76px)}
+.policy .lead {margin:18px 0 44px}
+.policy h2 {margin:36px 0 8px;font-size:22px;line-height:1.2;letter-spacing:-.035em}
+.policy p {margin:0 0 14px;font-size:17px;line-height:1.6;color:#fff2eb}
+.policy a {text-decoration:underline;text-underline-offset:4px}
+.policy .address {display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-bottom:6px}
+.policy .address a {font-size:clamp(22px,3vw,30px);letter-spacing:-.035em}
+.address .action {min-height:44px;font-size:15px;color:#fff8f0}
+#copied {min-height:1.6em;margin:0;font-size:15px}
