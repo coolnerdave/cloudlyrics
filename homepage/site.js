@@ -76,34 +76,6 @@ document.querySelector('#save').addEventListener('click', async () => {
   }
 });
 
-const review = document.querySelector('.translated');
-const translate = review.querySelector('button');
-const original = review.querySelector('[lang="ru"]');
-const english = review.querySelector('[lang="en"]');
-translate.hidden = false;
-function showEnglish(active) {
-  original.setAttribute("aria-hidden", String(active));
-  english.setAttribute("aria-hidden", String(!active));
-  translate.textContent = active ? 'Русский' : 'English';
-  translate.lang = active ? 'ru' : 'en';
-}
-review.addEventListener('pointerenter', event => {
-  if (event.pointerType === 'mouse') showEnglish(true);
-});
-review.addEventListener('pointerleave', event => {
-  if (event.pointerType === 'mouse' && !review.matches(':focus-within')) showEnglish(false);
-});
-review.querySelector('a').addEventListener('focus', event => {
-  if (event.target.matches(':focus-visible')) showEnglish(true);
-});
-review.addEventListener('focusout', event => {
-  if (!review.contains(event.relatedTarget)) showEnglish(false);
-});
-review.addEventListener('keydown', event => {
-  if (event.key === 'Escape') showEnglish(false);
-});
-translate.addEventListener('click', () => showEnglish(english.getAttribute('aria-hidden') === 'true'));
-
 if ('IntersectionObserver' in window && !reduced.matches) {
   const reveal = new IntersectionObserver(entries => {
     for (const entry of entries) {

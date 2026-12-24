@@ -60,7 +60,7 @@ figure {width:min(78%,1040px);margin:clamp(34px,5vh,66px) auto 0}
 .features,.reviews {width:min(78%,1040px);margin:clamp(44px,6vw,76px) auto 0;text-align:left}
 .reviews h2 {margin:0 0 20px;font-size:clamp(32px,3.4vw,48px);line-height:1.1;letter-spacing:-.055em}
 .reviews em {display:inline;font-size:1em;letter-spacing:-.045em}
-.reviews ul {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.reviews ul {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1.7fr 1fr;gap:14px}
 .reviews a {display:flex;flex-direction:column;height:100%;padding:clamp(18px,2vw,27px);background:#ffffff08;border:1px solid #fff2;border-radius:18px}
 .reviews a:hover {background:#ffffff10;border-color:#ff986580}
 .reviews a:focus-visible {outline-offset:-3px;box-shadow:none}
@@ -70,16 +70,8 @@ figure {width:min(78%,1040px);margin:clamp(34px,5vh,66px) auto 0}
 .reviews a:hover span {text-decoration:underline;text-underline-offset:4px}
 footer {border-top:1px solid #ffffff25;color:#c1b8b6}
 footer span {margin-right:auto}
-.translated {position:relative}
-.languages {display:grid}
-.languages q {grid-area:1/1}
-.languages [aria-hidden="true"] {visibility:hidden}
-.translated button {position:absolute;right:12px;bottom:16px;min-height:44px;padding:0 12px;color:#ffbb95;font-size:14px;text-decoration:underline;text-underline-offset:4px}
-.translated span {padding-right:74px}
 @media(min-width:761px) and (max-width:1120px){
   .features {width:92%}
-  .reviews ul {grid-template-columns:repeat(2,1fr)}
-  .translated {grid-column:1/-1}
 }
 @media(max-width:760px){
   header,footer {padding:14px 0;gap:14px}
