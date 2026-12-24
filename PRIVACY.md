@@ -1,8 +1,36 @@
 # CloudLyrics privacy policy
 
+## Version 4.2.1
+
+**What changed.** Previous versions could look up songs while the panel was closed. CloudLyrics now waits for you to open compact or fullscreen lyrics and choose a mode. This applies to new listeners and people upgrading. Cancel or press Escape to leave lookup disabled on first use.
+
+### What leaves your browser
+
+Both modes read the current SoundCloud track and player to display artwork and synchronise lyrics. Artwork loads from SoundCloud and its image servers. Each service you contact receives your IP address and may keep request logs under its own policies.
+
+- **Automatic matching** sends the track title and artist, and where available duration and album, to LRCLIB and Better Lyrics. If needed, lyrics.ovh receives the artist and title. When a title swaps letters for numbers, the normal spelling may be tried too. Automatic lookup runs only while a lyrics view is open.
+- **Manual search only** skips automatic lyric requests. In either mode, Find lyrics sends submitted terms to LRCLIB. To check timing for a close result, Better Lyrics may receive the matching artist, title, album and duration.
+- **Timed comments** is off by default. When you enable it in fullscreen, CloudLyrics may briefly load the public track in an embedded SoundCloud page to read more timestamped comments. SoundCloud can receive the page request with your existing session. CloudLyrics keeps comments in tab memory only and clears them when you turn the feature off.
+- **Track & artist** requests the public track page from SoundCloud for the description and the artist's own profile text. If that profile has no biography, the artist name goes to Wikipedia, with the song title when several artists share the name. These requests start when you open the sleeve.
+- **Motion artwork** is off unless you choose Motion. It animates the SoundCloud cover already on screen, on your device, and sends nothing.
+- **Translate this song** sends lyric lines and the chosen language pair to MyMemory only when you request translation.
+- Sharing a lyric image, copying, downloading or posting to X is initiated by you. Your chosen destination receives what you share.
+
+CloudLyrics processes audio frequency information locally for visual effects. It does not upload your audio, run analytics, show ads or sell user data. CloudLyrics uses and transfers user data in accordance with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/policies#user-data), including its Limited Use requirements.
+
+### Your choices and storage
+
+Change modes or withdraw consent under **Lyrics & privacy** in the fullscreen settings or compact gear. Closing both views stops automatic lookup. Withdrawal closes the active view and requires you to choose again before resuming. Requests already sent cannot be recalled.
+
+Your choice, viewing preferences and saved matches stay in browser extension storage. So do effects you place on words, which are saved with the track link, artist, title, length and times, but not the lyric text. Automatic results and translations use temporary memory. To limit repeat requests, the extension can keep up to 300 failed Better Lyrics lookup keys (format, title, artist, duration and optional album) and service retry times in browser session storage. A missing recording suppresses that lookup for up to 24 hours, an authorization failure for one minute. Withdrawing consent clears these entries. A saved match can include the public track URL, lyrics, credits and timing. The extension keeps up to 50 matches within 2 MiB. To remove one, open Find lyrics and choose **Forget saved lyrics** in manual mode or **Use automatic lyrics** in automatic mode. Withdrawing consent preserves your saved choices. Uninstalling removes extension storage. Older versions may have left cached lyrics in SoundCloud site storage. Clearing that site data may sign you out.
+
+Questions? [hello@cloudlyrics.org](mailto:hello@cloudlyrics.org)
+
+---
+
 ## Version 4.2.0
 
-CloudLyrics reads the current track and player on SoundCloud to find and synchronise lyrics. Automatic lookup can run even when the lyrics panel is closed. Track titles and artists are sent to LRCLIB, Better Lyrics and, when needed, lyrics.ovh. Matching can include recording duration and album. Manual lyric searches send your search terms to LRCLIB. Last.fm and Wikipedia receive artist names for biographies. Wikipedia may also receive track titles. Artwork and thumbnails load from SoundCloud and Wikimedia. These requests disclose your IP address to the receiving service.
+CloudLyrics reads the current track and player on SoundCloud to find and synchronise lyrics. Automatic lookup can run even when the lyrics panel is closed. Track titles and artists are sent to LRCLIB, Better Lyrics and, when needed, lyrics.ovh. Matching can include recording duration and album. Manual lyric searches send your search terms to LRCLIB. Better Lyrics may also receive details of the best match to check for more precise timing. Last.fm and Wikipedia receive artist names for biographies. Wikipedia may also receive track titles. Artwork and thumbnails load from SoundCloud and Wikimedia. These requests disclose your IP address to the receiving service.
 
 Translation is optional. When you choose Translate this song, MyMemory receives lyric lines and the selected language pair. Turning translation off stops outstanding work. It cannot retract lines already sent. Providers apply their own privacy and retention rules.
 
