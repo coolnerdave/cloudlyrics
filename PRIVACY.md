@@ -1,6 +1,6 @@
 # CloudLyrics privacy policy
 
-## Version 4.2.1
+## Version 4.3.0
 
 **What changed.** Previous versions could look up songs while the panel was closed. CloudLyrics now waits for you to open compact or fullscreen lyrics and choose a mode. This applies to new listeners and people upgrading. Cancel or press Escape to leave lookup disabled on first use.
 
