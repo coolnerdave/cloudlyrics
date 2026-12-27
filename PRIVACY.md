@@ -1,6 +1,6 @@
 # CloudLyrics privacy policy
 
-## Version 4.3.0
+## Versions 4.3.0 and 4.3.1
 
 **What changed.** Previous versions could look up songs while the panel was closed. CloudLyrics now waits for you to open compact or fullscreen lyrics and choose a mode. This applies to new listeners and people upgrading. Cancel or press Escape to leave lookup disabled on first use.
 
@@ -23,6 +23,10 @@ CloudLyrics processes audio frequency information locally for visual effects. It
 Change modes or withdraw consent under **Lyrics & privacy** in the fullscreen settings or compact gear. Closing both views stops automatic lookup. Withdrawal closes the active view and requires you to choose again before resuming. Requests already sent cannot be recalled.
 
 Your choice, viewing preferences and saved matches stay in browser extension storage. So do effects you place on words, which are saved with the track link, artist, title, length and times, but not the lyric text. Automatic results and translations use temporary memory. To limit repeat requests, the extension can keep up to 300 failed Better Lyrics lookup keys (format, title, artist, duration and optional album) and service retry times in browser session storage. A missing recording suppresses that lookup for up to 24 hours, an authorization failure for one minute. Withdrawing consent clears these entries. A saved match can include the public track URL, lyrics, credits and timing. The extension keeps up to 50 matches within 2 MiB. To remove one, open Find lyrics and choose **Forget saved lyrics** in manual mode or **Use automatic lyrics** in automatic mode. Withdrawing consent preserves your saved choices. Uninstalling removes extension storage. Older versions may have left cached lyrics in SoundCloud site storage. Clearing that site data may sign you out.
+
+### This website
+
+cloudlyrics.org sets no cookies, has no analytics or ads and stores nothing in your browser. It is hosted on GitHub Pages, which logs visitor IP addresses for security. Links to the browser stores, GitHub and Ko-fi open their sites, which follow their own policies. Browser stores can count visits and installs on their own pages, and the Chrome Web Store may use Google Analytics for this. If you email us, we receive your address and message.
 
 Questions? [hello@cloudlyrics.org](mailto:hello@cloudlyrics.org)
 

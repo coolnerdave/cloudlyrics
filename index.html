@@ -9,16 +9,21 @@
   <meta name="description" content="CloudLyrics is a free browser extension that shows lyrics on SoundCloud, synced to the music when timing is available. For Chrome and Firefox on desktop.">
   <meta name="theme-color" content="#100e0f">
   <link rel="canonical" href="https://www.cloudlyrics.org/">
+  <meta property="og:site_name" content="CloudLyrics">
   <meta property="og:title" content="CloudLyrics: SoundCloud lyrics for Chrome and Firefox">
   <meta property="og:description" content="Follow the words in fullscreen or keep a small lyrics panel beside your music. Free for Chrome and Firefox.">
   <meta property="og:url" content="https://www.cloudlyrics.org/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://www.cloudlyrics.org/homepage/montage.jpg">
+  <meta property="og:image" content="https://www.cloudlyrics.org/homepage/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CloudLyrics. Lyrics for SoundCloud, free for Chrome and Firefox.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="homepage/breath-96.png" sizes="96x96">
+  <link rel="apple-touch-icon" href="homepage/apple-touch-icon.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"CloudLyrics","applicationCategory":"BrowserApplication","operatingSystem":"Windows, macOS, Linux, ChromeOS","inLanguage":["en","ru"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://www.cloudlyrics.org/","downloadUrl":"https://chromewebstore.google.com/detail/jbdcddljoojojilncpkkbpignjabnmfa","description":"Free browser extension that shows synced lyrics on SoundCloud in fullscreen or a compact floating panel, for Chrome and Firefox on desktop."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does SoundCloud have built-in lyrics?","acceptedAnswer":{"@type":"Answer","text":"SoundCloud does not include a built-in synced lyrics view. CloudLyrics adds fullscreen and compact synced lyrics directly to SoundCloud on desktop."}},{"@type":"Question","name":"Which browsers work with CloudLyrics?","acceptedAnswer":{"@type":"Answer","text":"CloudLyrics works on Google Chrome, Firefox, Microsoft Edge, Opera, and Yandex Browser on Windows, macOS, Linux, and ChromeOS."}},{"@type":"Question","name":"Is CloudLyrics free and private?","acceptedAnswer":{"@type":"Answer","text":"Yes. CloudLyrics is free with no account required, no ads, and you choose whether lyrics are fetched automatically or only when you search."}}]}]}</script>
-  <link rel="stylesheet" href="homepage/site.css?v=12">
-  <script defer src="homepage/site.js?v=11"></script>
+  <link rel="stylesheet" href="homepage/site.css?v=13">
+  <script defer src="homepage/site.js?v=12"></script>
 </head>
 <body>
   <header>
@@ -51,7 +56,7 @@
     <figure aria-label="CloudLyrics fullscreen preview">
       <div class="screen">
         <button id="play-demo" aria-controls="film" aria-label="Play demo" hidden></button>
-        <video id="film" tabindex="-1" hidden muted playsinline loop preload="none" width="1440" height="810" poster="homepage/montage.jpg" aria-label="Silent demo of lyrics highlighting word by word across three tracks with artwork colours changing to match" src="homepage/montage.mp4"></video>
+        <video id="film" tabindex="-1" hidden muted playsinline loop preload="none" width="1440" height="810" poster="homepage/montage.jpg" aria-label="Silent demo of lyrics highlighting word by word across three tracks with artwork colours changing to match" src="homepage/montage.mp4?v=2"></video>
         <img src="homepage/montage.jpg" width="1440" height="810" fetchpriority="high" alt="Highlighted lyrics beside album artwork on a dark teal background.">
       </div>
     </figure>
@@ -131,11 +136,26 @@
       </dl>
       <p class="ru-note" lang="ru"><strong>По-русски:</strong> CloudLyrics — бесплатное расширение для текста песен на SoundCloud с синхронизацией, переводом и полноэкранным режимом для Chrome, Firefox, Яндекс Браузера и Opera.</p>
     </section>
+    <section class="closing" aria-labelledby="closing-title">
+      <h2 id="closing-title">Add it to <em>your browser</em></h2>
+      <div class="stores">
+        <a class="action primary" href="https://chromewebstore.google.com/detail/jbdcddljoojojilncpkkbpignjabnmfa">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.6h10M8.2 14.2l-5-8.7M15.8 14.2l-5 8.7" stroke="currentColor" stroke-width="1.7"/></svg>
+          <span><span class="install">Add to </span>Chrome</span>
+        </a>
+        <a class="action" href="https://addons.mozilla.org/addon/cloudlyrics/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 7.7c.4 1.3.4 2.4.1 3.2C20.7 6.8 17 5.3 17 1c-3.8 3.5-3.3 6-1.6 8.3 1.5 2.1.8 4.8-.8 5.9-2.3 1.6-5.3.6-6.1-1.5 1.2.6 2.4.6 3.3-.2.8-.7 1.6-.8 2.5-.6-1.1-1.8-2.8-1.7-4.2-1.7L8.8 9.8l2.3-2.5-3.6.6c-1.2-.7-1.6-1.8-1.6-3.1C4 6.3 3.1 8.2 3 10.5L1.8 9c-2 7.4 3.3 14 10.1 14 8.2 0 13.3-8.3 9.1-15.3Z"/></svg>
+          <span><span class="install">Add to </span>Firefox</span>
+        </a>
+      </div>
+      <p class="free">Free &nbsp;·&nbsp; No account required</p>
+    </section>
   </main>
   <footer>
     <span>CloudLyrics</span>
     <a class="effects-link" href="effects/">CloudLyrics Effects ↗</a>
     <a href="privacy/">Privacy</a>
+    <a href="terms/">Terms</a>
     <a href="contact/">Contact</a>
   </footer>
 </body>

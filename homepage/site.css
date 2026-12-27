@@ -81,9 +81,12 @@ figure {width:min(82%,1040px);margin:clamp(32px,5vh,64px) auto 0}
 .faq dl > div {padding:var(--sp-5);border-radius:var(--r-lg);border:1px solid #fff2;background:#1e13148a}
 .faq dt {margin:0 0 var(--sp-2);font-size:15px;font-weight:700;color:#fff8f0;line-height:1.35}
 .faq dd {margin:0;font-size:14px;line-height:1.55;color:#d6cbc7}
-.faq dd a {color:#ffae84;text-underline-offset:3px}
+.faq dd a {color:#ffae84;text-decoration:underline;text-underline-offset:3px}
 .faq .ru-note {margin:var(--sp-4) 0 0;padding:var(--sp-3) var(--sp-4);border-radius:var(--r-md);border:1px solid #ffffff1a;background:#ffffff08;font-size:13px;line-height:1.55;color:#cbc0bc;text-align:center}
 .faq .ru-note strong {color:#fff8f0}
+.closing {margin:clamp(48px,6vw,72px) auto 0;width:min(90%,820px)}
+.closing h2 {margin:0 0 var(--sp-5);font-size:clamp(28px,3.4vw,44px);line-height:1.1;letter-spacing:-.05em}
+.closing em {display:inline;font-size:1em}
 footer {border-top:1px solid #ffffff25;color:#c1b8b6}
 footer span {margin-right:auto}
 /* M3 Window Size Classes: Expanded 840–1199px, Medium/Compact <840px, Compact <600px */

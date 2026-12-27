@@ -36,10 +36,12 @@ if (!reduced.matches && !navigator.connection?.saveData) startDemo();
 play.hidden = false;
 
 if (/Firefox\//.test(navigator.userAgent)) {
-  const [chrome, firefox] = document.querySelectorAll('.stores .action');
-  chrome.before(firefox);
-  firefox.classList.add('primary');
-  chrome.classList.remove('primary');
+  for (const stores of document.querySelectorAll('.stores')) {
+    const [chrome, firefox] = stores.querySelectorAll('.action');
+    chrome.before(firefox);
+    firefox.classList.add('primary');
+    chrome.classList.remove('primary');
+  }
 }
 
 const mobile = document.querySelector('#mobile');
@@ -49,6 +51,7 @@ function setDevice() {
     || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   mobile.hidden = !handheld;
   document.querySelector('.free').hidden = handheld;
+  document.querySelector('.closing').hidden = handheld;
 }
 phone.addEventListener('change', setDevice);
 setDevice();

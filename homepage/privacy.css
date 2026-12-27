@@ -1,3 +1,7 @@
+/* Dim the glow behind long text so it stays readable. */
+body:has(.policy)::before {opacity:.4}
+/* Short pages: carry the background to the bottom of the window. */
+body:has(.policy) {min-height:100vh}
 .policy {text-align:left;width:min(90%,680px);margin:auto}
 .policy h1 {font-size:clamp(40px,6vw,72px)}
 .policy .lead {margin:var(--sp-4) 0 var(--sp-7);max-width:none}
